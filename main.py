@@ -11,8 +11,8 @@ import os
 import sys
 
 LINE = (
-    "I had to eat the last one: "
-    "a leftover cookie would prove Santa never showed."
+    "I ate the last one to protect Santa: "
+    "a leftover cookie proves he never showed."
 )
 
 
